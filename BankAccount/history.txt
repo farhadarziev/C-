@@ -1,0 +1,5 @@
+[2025-11-03 16:01:37] Bank account created for Farhad, initial balance 500
+[2025-11-03 16:02:01] Bank account created for Farhad, initial balance 500
+[2025-11-03 16:02:10] Deposited 5. Balance: 505
+[2025-11-03 16:02:23] Withdrawn 205. Balance: 300
+[2025-11-03 16:02:25] Checked balance: 300
